@@ -1,0 +1,11 @@
+# CivicHire Solutions - robots.txt
+# https://www.civichire.com
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://www.civichire.com/sitemap.xml
+
+# Crawl-delay suggestion for well-behaved bots
+Crawl-delay: 1
